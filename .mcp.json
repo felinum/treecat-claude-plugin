@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "treecat": {
+      "type": "http",
+      "url": "https://mcp.treecat.io/mcp"
+    }
+  }
+}
