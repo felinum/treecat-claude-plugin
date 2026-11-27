@@ -9,6 +9,7 @@
     "url": "https://treecat.io"
   },
   "homepage": "https://wiki.treecat.io/ai-assistants",
+  "privacyPolicyUrl": "https://treecat.io/privacy",
   "license": "Proprietary",
   "keywords": ["reselling", "crosslisting", "inventory", "listings", "ecommerce"]
 }
