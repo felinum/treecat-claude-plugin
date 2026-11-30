@@ -20,7 +20,8 @@ This repository is the only home of the Treecat plugin for Claude. Its skill is 
 - `.mcp.json` points only at `https://mcp.treecat.io/mcp`, with no headers or secrets.
 - Only the manifest, the icon, `.mcp.json`, Markdown files and `skills/`: no hooks, commands, agents, scripts or top-level `bin/`.
 - No shell commands in any file here: the directory's scan flags download-and-run steps and reads of local settings.
-- `.claude-plugin/icon.png` stays a square PNG, 512–2048 px, under 2 MB. The directory takes the icon only when a submission is first saved.
+- The icon stays a square PNG, 512–2048 px, under 2 MB. The directory takes the icon only when a submission is first saved.
+- Never name the icon or any other image by its file name in a file here: the directory's scan refuses an image that a file names, as code that could run it.
 - Each text file under 256 KiB (`reference/tools.md` is about 120 KB); a larger one holds the release for manual review.
 - `SKILL.md` mentions every file in `skills/treecat/`.
 - The repository must be public before the listing goes live.
