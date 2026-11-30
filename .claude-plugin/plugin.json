@@ -1,7 +1,7 @@
 {
   "name": "treecat",
   "displayName": "Treecat",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run your Treecat resale store from Claude: inventory, listings, crosslisting, prices, photos and sales across eBay, Poshmark, Mercari, Shopify and more, plus answers from Treecat Help.",
   "author": {
     "name": "Treecat LLC",
@@ -9,7 +9,11 @@
     "url": "https://treecat.io"
   },
   "homepage": "https://wiki.treecat.io/ai-assistants",
+  "repository": "https://github.com/felinum/treecat-claude-plugin",
+  "documentationUrl": "https://wiki.treecat.io/ai-assistants",
+  "supportUrl": "https://wiki.treecat.io",
   "privacyPolicyUrl": "https://treecat.io/privacy",
+  "termsOfServiceUrl": "https://treecat.io/terms",
   "license": "Proprietary",
   "keywords": ["reselling", "crosslisting", "inventory", "listings", "ecommerce"]
 }
